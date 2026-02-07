@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sorry ❤️</title>
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  overflow: hidden;
+}
+.page {
+  display: none;
+  max-width: 600px;
+  padding: 40px;
+}
+.active { display: block; }
+img {
+  width: 220px;
+  border-radius: 20px;
+}
+button {
+  margin-top: 30px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  background: white;
+  color: #ff6b81;
+}
+button:hover { transform: scale(1.1); }
+</style>
+</head>
+<body><!-- Page 1 Teddy --><div class="page active" id="p1">
+  <h1>Please Listen ❤️</h1>
+  <img src="https://i.imgur.com/jQ9XG6T.png" alt="crying teddy" />
+  <br />
+  <button onclick="next(2)">Next ➜</button>
+</div><!-- Page 2 Sorry Message --><div class="page" id="p2">
+  <h1>I'm Really Sorry 😔</h1>
+  <p>
+    I know maine tumhe hurt kiya… I'm really sorry. Ye sab misunderstanding thi,
+    aur main promise karta hoon aisi misunderstanding fir nahi hogi.
+    Tum meri life me bohot special ho… please ek chance de do sab theek karne ka.
+  </p>
+  <button onclick="next(3)">Next ➜</button>
+</div><!-- Page 3 Soft Message --><div class="page" id="p3">
+  <h1>One Last Thing ❤️</h1>
+  <p>
+    Please forgive me… I really care about you.
+    I promise I'll try to be better.
+    Just give me one chance to make things right again.
+  </p>
+</div><script>
+function next(n) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById('p'+n).classList.add('active');
+}
+</script></body>
+</html>
